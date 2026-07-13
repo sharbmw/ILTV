@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Kan11" tvg-name="כאן 11" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ee/Kan_11_logo_2023.svg" group-title="Israel",כאן 11
+https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Keshet12" tvg-name="קשת 12" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/Keshet_12_logo_2018.svg" group-title="Israel",קשת 12
+https://d2249b6f08tjt0.cloudfront.net/k12dvr/eyJhbGciOiJIUzI1NiJ9.eyJwYXRoIjoiXC9rMTJkdnJcL21hc3Rlci5tM3U4P2ItaW4tcmFuZ2U9MC0xODAwIiwidGltZXN0YW1wIjoxNzgzMTYwNDk3NjIwfQ.Mi6FxadscL5is7p5SUubwZ-Ed84HACeQ6FBfPGFNXZ4/playlist_2.m3u8?_uid=20726640-904d-4809-b9ac-ca617d848961&rK=b2&_did=10463100-9371-c6ba-67c2-3e3e1dc40a52
+
+#EXTINF:-1 tvg-id="Reshet13" tvg-name="רשת 13" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/30/Reshet_13_logo_2018.svg" group-title="Israel",רשת 13
+https://d18b0e6mopany4.cloudfront.net/out/v1/1a7c55961dec4c72b51d79e5d9216cff/index.m3u8
+
+#EXTINF:-1 tvg-id="Now14" tvg-name="ערוץ 14" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4b/Channel_14_Israel_logo.png" group-title="Israel",ערוץ 14
+https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="i24News" tvg-name="i24 News עברית" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/07/I24news_Hebrew_Logo.svg" group-title="Israel",i24 News עברית
+https://i24newshebrew-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8
